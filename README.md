@@ -1,6 +1,6 @@
 # Two questions of Jerrum and Patel on zeros of the independence polynomial
 
-This repository holds the paper `main.tex` (compiled as `main.pdf`) and the script `check.py`.
+This repository holds the paper `main.tex` (compiled as [`main.pdf`](main.pdf)) and the script `check.py`.
 
 The paper is archived on Zenodo: https://doi.org/10.5281/zenodo.24434503 (all versions).
 
